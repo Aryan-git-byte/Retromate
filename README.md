@@ -1,147 +1,38 @@
-# RetroMate 🎮
+# Retromate
+its a fully opensource , DIY, gaming , handheld console, in which u can play games like SNES, NES, GBA, GB, PS etc. it can also do tasks such as alarms, timer, some ethical hacking maybe and low memory desktop tasks, will figure out more as per i go
 
-heyy! this is **RetroMate**, my custom raspberry pi zero 2 w based handheld retro console.
+## i will hand solder all the components in this BOM:
+|Qty|Component|Link|cost
+|-|-|-|-
+|1| raspberry pi zero 2 w|https://rees52.com/products/raspberry-pi-zero-2w-with-broadcom-bcm2710a1-processor-wi-fi-bluetooth?_pos=17&_sid=ed22ed104&_ss=r&src=raspberrypi|rs 2499
+|1|3.5" SPI TFT display|https://robu.in/product/3-5-touch-screen-lcd-raspberry-pi/| rs 937
+|1| MicroSD Card|https://robu.in/product/sandisk-micro-sd-sdhc-32gb-class-10-memory-card-with-adapter/|rs 899 
+|1| MAX98357A I2S Amplifier Module|https://robu.in/product/smartelex-i2s-audio-breakout-max98357a/ |rs 171
+|1|8Ω Speaker|https://robu.in/product/0-5w-8ohm-trumpet-diameter-36mm/|rs 28
+|1| 3.7V LiPo Battery 2000 amps| sourced locally |approx 200-300
+|1| TP4056 Charging Module|https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/|rs 14
+|1| MT3608 Boost Converter|https://robu.in/product/mt3608-2a-max-dc-dc-step-up-power-module-booster-power-module/| rs 36
+|1| SPST On/Off Power Switch|https://robu.in/product/spst-rocker-switch-pack-of-3/|rs 14
+|1| 6×6mm Tactile Push Button Switch|https://robu.in/product/6x6x5-tactile-push-button-switch/ |pack of 10 - rs 14
 
----
+## by following this schematic
 
-## what it does
+![image](schematic/Schematic_RetroMate_2026-02-18.png)
 
-* runs retro games (nes / snes / gb / gba etc.)
-* 3.5" SPI display (480x320)
-* physical D-pad + ABXY + start/select
-* I2S digital audio
-* fully custom 3d printed enclosure
+and i have also made a cool case for this project which looks like this
 
-portable. clean. 
+![image](images/image.png)
 
----
+yeah talking about its features it has 10 buttons for ABXY, DPAD, START and Select
 
-## development journey
+and it has a speaker, bluetooth wifi , and a 3.5 touch resistive display
 
-### 🧠 idea phase
+### the cad model specs are:   
+Length: 175 mm    
+Thickness: ~30 mm
 
+it also has a rechargable battery inside , which charges through type c, will update the runtime, charging time etc after testing, but as of now the approximate may be:
+2 hr of gaming and 2-2.5 hr of charging
 
-listed components:
-
-* pi zero 2 w
-* spi display
-* lipo + tp4056
-* max98357a audio amp
-* tactile switches
-
-goal: hand solder everything and make it fit inside a clean 3d printed shell.
-
----
-
-### 🔌 schematic
-
-
-buttons go directly to GPIO (internal pullups).
-I2S for audio.
-boost converter to feed 5V to the pi.
-
-
-schematic done first.
-
----
-
-### 🧱 enclosure design (fusion360)
-
-this part took the most effort.
-
-* designed main body
-* aligned 10 buttons
-* created speaker cutouts
-* added screw posts
-* reduced wall thickness to 3.6mm
-* added fillets for ergonomics
-* spent 1 hour just making the type-c hole correct 😭
-
-button modals were tricky but they fit perfectly now.
-
-length: **175mm**
-thickness: around **30mm**
-
-feels like a real handheld now.
-
----
-
-## hardware architecture
-
-### power flow
-
-```
-LiPo (3.7V)
-   ↓
-TP4056 (charging + protection)
-   ↓
-MT3608 boost → 5V
-   ↓
-Pi Zero 2 W
-```
-
-### audio
-
-```
-Pi I2S → MAX98357A → 8Ω speaker
-```
-
-### buttons
-
-```
-GPIO → tactile switch → GND
-```
-
-simple wiring. no overcomplication.
-
----
-
-## BOM (v1.0)
-
-### 🧠 core
-
-* 1x Raspberry Pi Zero 2 W
-* 1x 3.5" SPI TFT display
-* 1x 32GB microSD
-
-### 🔊 audio
-
-* 1x MAX98357A I2S amp
-* 1x 8Ω speaker
-
-### 🔋 power
-
-* 1x 3.7V 2000mAh LiPo
-* 1x TP4056 (type-c)
-* 1x MT3608 boost converter
-* 1x SPST rocker switch
-
-### 🎮 controls
-
-* 10x 6×6mm tactile switches
-
-total cost ≈ ₹5.5k–6k depending on GST + shipping.
-
----
-
-## next steps
-
-
-* assemble hardware
-* configure retropie
-* add side apps:
-
-  * pomodoro timer
-  * calculator
-  * file manager
-  * maybe mini utilities
-
----
-
-this project is basically my attempt at building my own  console.
-
-still more to improve, but design phase is complete.
-
-next: bring it to life.
-
-GG 🎮
+yhh pretty much thats all about this ,thanks
+let me if you'd like any improvement and have any idea
