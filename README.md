@@ -15,6 +15,7 @@ its a fully opensource , DIY, gaming , handheld console, in which u can play gam
 |1| SPST On/Off Power Switch|https://robu.in/product/spst-rocker-switch-pack-of-3/|rs 14
 |1| 6×6mm Tactile Push Button Switch|https://robu.in/product/6x6x5-tactile-push-button-switch/ |pack of 10 - rs 14
 
+the total approx including the shipping will be 2200 rs for the components from robu including shipping and 3000 for the rees52 raspberry pi zero 2 w, including the shipping and gst, so total would be 5200 for the components.
 ## by following this schematic
 
 ![image](schematic/Schematic_RetroMate_2026-02-18.png)
