@@ -34,7 +34,7 @@ Here's the schematic i have completely connected all the pins, so this is the ro
 
 ![Schematic](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTk2MjUsInB1ciI6ImJsb2JfaWQifX0=--e387718eb81020fddc087e03744a8649fdabe31b/Schematic_RetroMate_2026-02-07.png)
 
-**Total time spent: 1 hour**
+**Total time spent: 4 hour**
 
 # February 17th: Started the 3D case
 
@@ -61,7 +61,7 @@ and also decreased the thickness, and added fillet, now this is ergonomically go
 
 ![polished case](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1OTk4LCJwdXIiOiJibG9iX2lkIn19--20e9c5da1cfd378095b99d1b54ccb9ab3a3bd484/image.png)
 
-**Total time spent: 1 hour**
+**Total time spent: 2 hour**
 
 # February 18th: Button models done & everything fits!
 
@@ -80,7 +80,7 @@ and it fits perfectly too:
 
 So with this the whole design is completed and the schematic is already done, so the next i m going to push these to github and then submit for review
 
-**Total time spent: 2 hours**
+**Total time spent: 1 hours**
 
 # February 18th: BOM done & added power switch
 
@@ -101,7 +101,7 @@ so while preparing BOM, i got to know that there is no main power switch so i ad
 | 1 | SPST On/Off Power Switch | https://robu.in/product/spst-rocker-switch-pack-of-3/ | rs 14 |
 | 1 | 6×6mm Tactile Push Button Switch | https://robu.in/product/6x6x5-tactile-push-button-switch/ | pack of 10 - rs 14 |
 
-**Total time spent: 1 hour**
+**Total time spent: 1 hour 30 min**
 
 # May 2nd: Back at it — finalizing parts & updating 3D model
 
@@ -131,4 +131,4 @@ along with the 2W. then after doing this i started by importing the model of the
 
 Timelapse: https://public.lapse-hackclub.link/timelapses/iGcd2RtZ-f-I/timelapse-iGcd2RtZ-f-I.mp4
 
-**Total time spent: 2 hours**
+**Total time spent: 1 hours 19 min**
